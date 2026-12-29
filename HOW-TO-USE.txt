@@ -1,0 +1,180 @@
+NOSEE GRAFFITI 0.23.1 BETA  -  for VISE only
+============================================
+
+This is an early test version. A lot is unfinished, and the newest part
+(how the crews live in the street) has not been played much yet.
+Expect bugs. Single player only.
+
+Problems or questions: open an issue
+https://github.com/NoseeMods/nosee-graffiti/issues
+
+
+1. WHAT YOU NEED
+----------------
+- GTA VI 1.0.2.1
+- VISE 1.1.0 or newer. ViceHook does not work yet.
+- Nosee Mod Menu (free). You can paint without it, but the crews, paint
+  that runs out and some other options are switched on there:
+  https://github.com/NoseeMods/nosee-mod-menu/releases/latest
+
+
+2. INSTALL
+----------
+1. Close the game.
+2. Make a copy of your saved games. This is a beta.
+3. Open the folder "copy into the VISE folder" in this zip. Copy
+   everything in it (mods, nosee_graffiti, plugins, scripts) into your
+   VISE folder: the one with vise_core.dll in it. With LarpMoreBetter
+   that is the folder "bin". Say yes if Windows asks to merge folders.
+4. Start the game and load your story.
+
+It worked when "Spray Can" is among the melee weapons in the weapon wheel.
+
+
+3. YOUR FIRST GRAFFITI
+----------------------
+1. Open the weapon wheel and choose the Spray Can.
+   Not there? Nosee Mod Menu > Nosee Graffiti > Get a spray can.
+2. Press R and pick a design.
+3. Press the right mouse button and aim at a wall. Mouse wheel: size.
+   Z / X: turn. Left mouse button: place it.
+4. Hold the left mouse button and follow the shapes with the mouse until
+   the picture is done. (Do not like the shapes? Switch off "Follow shapes
+   to paint" in the settings, then you only hold the button.)
+
+It works on walls, the ground, things, cars and people. Pictures stay
+where you painted them and are kept for each saved game.
+
+
+4. KEYS
+-------
+The keys for what you are doing are always at the bottom right of the
+screen. They only belong to the mod while the can is in your hand.
+
+                        Keyboard, mouse     Xbox              PlayStation
+Designs                 R                   B                 Circle
+Colors                  hold R              hold B            hold Circle
+Menu and settings       C                   X                 Square
+Aim / cancel / done     right mouse         LT                L2
+Place, spray            left mouse          RT                R2
+Size, line width        mouse wheel         D-pad up/down     D-pad up/down
+Size in big steps       Shift + wheel       hold L stick +    hold L3 +
+                                            D-pad up/down     D-pad up/down
+Turn a design           Z / X               LB / RB           L1 / R1
+Opacity (drawing)       Shift + wheel       in the wheel      in the wheel
+Undo a line (drawing)   Z                   D-pad left        D-pad left
+Tool (drawing)          1 - 3               LB / RB           L1 / R1
+Remove white paper      hold C, placing     hold X            hold Square
+Shake the can           Q                   L stick           L3
+First person            N                   R stick           R3
+Drop the can            hold F              hold Y            hold Triangle
+Head lamp, on foot      H                   R stick + up      R3 + up
+Crew zones on the map   G on the big map    L stick           L3
+
+Controllers have been tested very little. Please tell me what goes wrong.
+
+
+5. THE MENU (R, then C, or C)
+-----------------------------
+Designs     All pictures. Tint them or change their colors.
+Crew        The pieces of your own crew. Only these take over walls.
+Free draw   Draw by hand: brush, colors, width, opacity, palettes.
+Lettering   Type a word, choose a style, and it becomes a graffiti.
+Settings    Size, finish, wear, drips, sound, police, people.
+
+YOUR OWN DESIGNS
+1. Open the folder nosee_graffiti\Pictures in your VISE folder.
+2. Copy your picture into it: PNG, JPG or WEBP. Not into a folder inside
+   it. The file name becomes the name in the menu.
+3. The game can stay open. After a few seconds the picture is in the menu
+   under Designs. Pick it and paint it like any other.
+
+   Best: a PNG with a transparent background, 1000 to 2000 pixels wide.
+   White paper around it? Select the picture in the menu and press X
+   (Xbox X, PlayStation Square) for "Remove white". Again: white is back.
+   To delete a design, take its file out of the folder. What you already
+   painted with it stays on the walls.
+
+   Use it for your crew: select it under Designs, press C (Xbox RT,
+   PlayStation R2) for its colors and turn on "Crew piece". It moves to
+   the tab Crew and now takes over walls.
+
+YOUR OWN FONTS: put TTF or OTF files into nosee_graffiti\Fonts.
+
+
+6. PEOPLE AND POLICE
+--------------------
+People stop, film you, praise or complain. If you paint somebody or their
+car, they may fight or run. Now and then somebody calls the police, and
+officers who see you act too. Both can be switched off in the settings.
+
+
+7. THE CREWS (switch them on first)
+-----------------------------------
+Nosee Mod Menu > Nosee Graffiti > Crews: On
+Also there: "Crew zones on the map".
+
+Three crews hold the neighborhoods: Los Cuervos (red), Las Palmas (green)
+and Static (blue). Yours is pink.
+
+- Every neighborhood has up to four walls with crew pieces. Cover them
+  all with your own crew pieces (tab Crew) and the neighborhood is yours.
+- They want it back, mostly at night. The game tells you. Go there and
+  stop them, or paint over their work.
+- Their members hang about there: on corners, around a radio, on bikes,
+  on a walk. The longer they hold a place, the more there are.
+- They leave you alone while you only walk by. Paint over their work,
+  push them or hit one, and those nearby come at you.
+- Who falls is not replaced for a long time. You can clear a place in one
+  night and take it.
+- Police can check them or chase them when they paint. Some get away.
+- Focus one of them (right mouse button, LT, L2) for more: ask what is
+  going on, or tell them to get off the block. One of your own crew can
+  come with you.
+
+
+8. PAINT THAT RUNS OUT (optional)
+---------------------------------
+Nosee Mod Menu > Nosee Graffiti > Paint runs out: On
+You then paint with the cans you carry, in twelve colors. Your pocket
+holds three. Shops sell cans, and pawn shops also sell a backpack for 30
+cans and a head lamp. With the backpack, C opens the bag.
+
+
+9. KNOWN PROBLEMS
+-----------------
+- VISE only. ViceHook comes later.
+- Focusing a crew member still shows the game's own name for them, such
+  as "Tattoo Artist".
+- Crew members wear no backpacks for now.
+- The crews' cars, radio, bikes and escapes from the police are new and
+  may look wrong.
+- Jason has been tested less than Lucia.
+
+
+10. REMOVE THE MOD
+------------------
+1. In the game: hold F with the can in your hand to drop it, then save.
+2. Close the game and delete from the VISE folder:
+   plugins\nosee_graffiti.asi
+   scripts\nosee_graffiti.luau
+   scripts\nosee_graffiti              (folder)
+   scripts\lib\nosee_graffiti_*.luau
+   mods\textures\nosee_graffiti_*.dgtex
+   nosee_graffiti                      (folder: your pictures and graffiti!)
+
+It is not known yet how a saved game made with the can behaves without the
+mod. That is why you made a copy of your saved games.
+
+
+11. REPORT A PROBLEM
+--------------------
+https://github.com/NoseeMods/nosee-graffiti/issues
+Write what you did and what happened, your launcher, and attach vise.log
+from the VISE folder. Look into the file first: it can contain folder
+names from your PC.
+
+
+Fonts: Rammetto One and Sedgwick Ave Display, SIL Open Font License. The
+licenses are beside them in nosee_graffiti\Fonts.
+Not affiliated with Rockstar Games.
