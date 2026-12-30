@@ -1,4 +1,4 @@
-NOSEE GRAFFITI 0.23.1 BETA  -  for VISE only
+NOSEE GRAFFITI 0.23.4 BETA  -  for VISE only
 ============================================
 
 This is an early test version. A lot is unfinished, and the newest part
@@ -35,6 +35,8 @@ It worked when "Spray Can" is among the melee weapons in the weapon wheel.
 ----------------------
 1. Open the weapon wheel and choose the Spray Can.
    Not there? Nosee Mod Menu > Nosee Graffiti > Get a spray can.
+   If your game cannot have it as a weapon, K takes it out instead
+   (controller: right stick pressed and D-pad right).
 2. Press R and pick a design.
 3. Press the right mouse button and aim at a wall. Mouse wheel: size.
    Z / X: turn. Left mouse button: place it.
@@ -150,11 +152,15 @@ cans and a head lamp. With the backpack, C opens the bag.
 - The crews' cars, radio, bikes and escapes from the police are new and
   may look wrong.
 - Jason has been tested less than Lucia.
+- Darner Native: the picture of the can in the weapon wheel can turn the
+  screen black. Then delete mods\textures\nosee_graffiti_*.dgtex; the mod
+  works without them.
 
 
 10. REMOVE THE MOD
 ------------------
 1. In the game: hold F with the can in your hand to drop it, then save.
+   (Without the mod the game does not know the spray can.)
 2. Close the game and delete from the VISE folder:
    plugins\nosee_graffiti.asi
    scripts\nosee_graffiti.luau
