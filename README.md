@@ -12,7 +12,7 @@ Spray graffiti anywhere in GTA VI: walls, the ground, cars, even people. Use the
 2. Copy everything from the folder `copy into the VISE folder` in the zip into your VISE folder, the one with `vise_core.dll` in it. LarpMoreBetter: that is the folder `bin`.
 3. Start the game. Choose the **Spray Can** in the weapon wheel, press **R** for the designs, then the right mouse button to aim.
 
-The crews, paint that runs out and some other options are switched on in the free [Nosee Mod Menu](https://github.com/NoseeMods/nosee-mod-menu/releases/latest).
+You start with seven cans of paint. Shops and the phone app have more, or switch off "Paint runs out" in the menu. The crews and some other options are switched on in the free [Nosee Mod Menu](https://github.com/NoseeMods/nosee-mod-menu/releases/latest).
 
 ## Your own designs
 

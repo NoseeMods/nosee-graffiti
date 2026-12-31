@@ -1,4 +1,4 @@
-NOSEE GRAFFITI 0.27.0 BETA  -  for VISE only
+NOSEE GRAFFITI 0.27.1 BETA  -  for VISE only
 ============================================
 
 This is an early test version. A lot is unfinished, and the newest parts
@@ -13,8 +13,8 @@ https://github.com/NoseeMods/nosee-graffiti/issues
 ----------------
 - GTA VI 1.0.2.1
 - VISE 1.1.0 or newer. ViceHook does not work yet.
-- Nosee Mod Menu (free). You can paint without it, but the crews, paint
-  that runs out and some other options are switched on there:
+- Nosee Mod Menu (free). You can paint without it, but the crews and
+  some other options are switched on there:
   https://github.com/NoseeMods/nosee-mod-menu/releases/latest
 
 
@@ -162,13 +162,18 @@ BAG     What is in your bag, and how it looks: 7 backpacks and 6 sports
 Not on your phone? Nosee Mod Menu > Nosee Graffiti > Open the crew app.
 
 
-9. PAINT THAT RUNS OUT (optional)
----------------------------------
-Nosee Mod Menu > Nosee Graffiti > Paint runs out: On
-You then paint with the cans you carry, in twelve colors. Your pocket
-holds three. Shops sell cans, and pawn shops also sell a backpack for 30
-cans and a head lamp. Or order them on your phone. With the bag, C opens
-it.
+9. PAINT THAT RUNS OUT
+----------------------
+You paint with the cans you carry, in twelve colors. You start with seven
+cans: enough for the three designs that come with the mod. "You need
+Orange" means that you do not have a can of that color.
+
+New cans: shops sell them, and your crew brings them if you order on your
+phone. Your pockets hold three. A backpack holds 30; pawn shops and the
+phone app have one, and a head lamp too. With the bag, C opens it.
+
+You want every color without end? Nosee Mod Menu > Nosee Graffiti >
+Paint runs out: Off
 
 
 10. KNOWN PROBLEMS
