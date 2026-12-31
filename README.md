@@ -1,6 +1,6 @@
 # Nosee Graffiti (beta)
 
-Spray graffiti anywhere in GTA VI: walls, the ground, cars, even people. Use the designs that come with it, your own pictures, lettering, or draw by hand. Switch on the crews and fight over 31 neighborhoods.
+Spray graffiti anywhere in GTA VI: walls, the ground, cars, even people. Use the designs that come with it, your own pictures, lettering, or draw by hand. Switch on the crews and fight over 31 neighborhoods: up to three of your own come along, bring you paint and have your back. There is an app for all of it on your phone.
 
 > **This is an early test version.** A lot is unfinished and the newest parts have hardly been played. Make a copy of your saved games first.
 

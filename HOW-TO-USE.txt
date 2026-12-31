@@ -1,8 +1,8 @@
-NOSEE GRAFFITI 0.23.4 BETA  -  for VISE only
+NOSEE GRAFFITI 0.27.0 BETA  -  for VISE only
 ============================================
 
-This is an early test version. A lot is unfinished, and the newest part
-(how the crews live in the street) has not been played much yet.
+This is an early test version. A lot is unfinished, and the newest parts
+(the phone app, the bags and the crew events) have not been played much.
 Expect bugs. Single player only.
 
 Problems or questions: open an issue
@@ -110,6 +110,9 @@ People stop, film you, praise or complain. If you paint somebody or their
 car, they may fight or run. Now and then somebody calls the police, and
 officers who see you act too. Both can be switched off in the settings.
 
+Graffiti is a small crime: one star, and it ends soon when nobody sees
+you. An officer who gets to you writes a fine. Wait and pay it, or run.
+
 
 7. THE CREWS (switch them on first)
 -----------------------------------
@@ -129,35 +132,59 @@ and Static (blue). Yours is pink.
   push them or hit one, and those nearby come at you.
 - Who falls is not replaced for a long time. You can clear a place in one
   night and take it.
+- They also leave a tag on other walls now and then, and may come to cover
+  one of yours.
 - Police can check them or chase them when they paint. Some get away.
 - Focus one of them (right mouse button, LT, L2) for more: ask what is
-  going on, or tell them to get off the block. One of your own crew can
-  come with you.
+  going on, or tell them to get off the block.
+- Up to three of your own crew can come with you. They climb where you
+  climb, get into your car and help you in a fight. Focus one of them to
+  let them paint a wall for you, help you paint or watch your back.
+- Crews fight each other at times. Yours may call you for help.
+
+CREW EVENTS
+Now and then something happens near you: they paint a car at a red light,
+want money for "their" street, dance in the road and so on. Not often, and
+the odd ones are rare. To see one now:
+Nosee Mod Menu > Nosee Graffiti > Crew events. It begins somewhere near you.
+Some need people or cars nearby, so try a busy street.
 
 
-8. PAINT THAT RUNS OUT (optional)
+8. THE PHONE APP
+----------------
+Your phone has a new app, "Graffiti Crew":
+ORDER   Cans, a bag and a head lamp, paid with the game's money. One of
+        your crew brings them.
+WALLS   Where the other crews' pieces are, and a mark on the map.
+CREW    News, and calling somebody to you.
+BAG     What is in your bag, and how it looks: 7 backpacks and 6 sports
+        bags. You really wear it. You can put it down and take it again.
+Not on your phone? Nosee Mod Menu > Nosee Graffiti > Open the crew app.
+
+
+9. PAINT THAT RUNS OUT (optional)
 ---------------------------------
 Nosee Mod Menu > Nosee Graffiti > Paint runs out: On
 You then paint with the cans you carry, in twelve colors. Your pocket
 holds three. Shops sell cans, and pawn shops also sell a backpack for 30
-cans and a head lamp. With the backpack, C opens the bag.
+cans and a head lamp. Or order them on your phone. With the bag, C opens
+it.
 
 
-9. KNOWN PROBLEMS
------------------
+10. KNOWN PROBLEMS
+------------------
 - VISE only. ViceHook comes later.
 - Focusing a crew member still shows the game's own name for them, such
   as "Tattoo Artist".
-- Crew members wear no backpacks for now.
-- The crews' cars, radio, bikes and escapes from the police are new and
-  may look wrong.
+- The crews' cars, radio, bikes, events and escapes from the police are new
+  and may look wrong.
 - Jason has been tested less than Lucia.
 - Darner Native: the picture of the can in the weapon wheel can turn the
   screen black. Then delete mods\textures\nosee_graffiti_*.dgtex; the mod
   works without them.
 
 
-10. REMOVE THE MOD
+11. REMOVE THE MOD
 ------------------
 1. In the game: hold F with the can in your hand to drop it, then save.
    (Without the mod the game does not know the spray can.)
@@ -173,7 +200,7 @@ It is not known yet how a saved game made with the can behaves without the
 mod. That is why you made a copy of your saved games.
 
 
-11. REPORT A PROBLEM
+12. REPORT A PROBLEM
 --------------------
 https://github.com/NoseeMods/nosee-graffiti/issues
 Write what you did and what happened, your launcher, and attach vise.log
